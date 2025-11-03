@@ -1,6 +1,8 @@
-# Propuesta Interactiva NextGent
+# 🚀 Propuesta Interactiva NextGent
 
-Propuesta interactiva para **aRetail** y **aProperties** desarrollada por NextGent - Agencia de Inteligencia Artificial.
+Propuesta interactiva profesional para **aRetail** y **aProperties** desarrollada por NextGent - Agencia de Inteligencia Artificial.
+
+**🔗 Repositorio:** https://github.com/nexgent-ai-systems/afinance
 
 ## 🚀 Soluciones Propuestas
 

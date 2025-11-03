@@ -36,12 +36,6 @@ const Hero = () => {
         initial="hidden"
         animate="visible"
       >
-        <motion.div className="hero-logos" variants={itemVariants}>
-          <img src="/Images/LOGO A RETAIL.svg" alt="aRetail" className="client-logo" />
-          <span className="separator">+</span>
-          <img src="/Images/LOGO A PROPERTIES.svg" alt="aProperties" className="client-logo" />
-        </motion.div>
-
         <motion.h1 variants={itemVariants} className="hero-title">
           Transformamos tu negocio inmobiliario con{' '}
           <span className="gradient-text">Inteligencia Artificial</span>
@@ -50,6 +44,12 @@ const Hero = () => {
         <motion.p variants={itemVariants} className="hero-subtitle">
           Automatización inteligente de PDFs y gestión avanzada de leads con IA
         </motion.p>
+
+        <motion.div className="hero-logos" variants={itemVariants}>
+          <img src="/Images/LOGO A RETAIL.svg" alt="aRetail" className="client-logo" />
+          <span className="separator">+</span>
+          <img src="/Images/LOGO A PROPERTIES.svg" alt="aProperties" className="client-logo" />
+        </motion.div>
 
         <motion.div variants={itemVariants} className="hero-features">
           <div className="feature-card">
